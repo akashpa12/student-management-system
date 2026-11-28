@@ -1,0 +1,10 @@
+# Java compiled files
+*.class
+bin/
+target/
+
+# Local database credentials
+db.properties
+
+# IDE temporary files
+.metadata/
